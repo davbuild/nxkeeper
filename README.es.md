@@ -38,6 +38,9 @@ El programa guarda `backups/`, `cache/` y `ajustes.json` junto al ejecutable, as
 carpeta propia del PC. Si esa carpeta no se puede escribir, van a `%LOCALAPPDATA%\NXKeeper`
 (Windows) o `~/.local/share/nxkeeper` (Linux).
 
+La interfaz está en castellano y en inglés: elige el idioma en la lista de arriba a la derecha.
+Empieza en castellano y recuerda tu elección.
+
 La casilla «microSD» empieza vacía; después recuerda la última ruta que cargaste.
 
 ## Uso
